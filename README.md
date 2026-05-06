@@ -24,6 +24,17 @@ Copy-Item .\Config\userinfo.example.json .\Config\userinfo.json
 
 Then fill `uid`, `mid`, and `access_key`.
 
+### How to get `uid`, `mid`, and `access_key`
+
+The easiest way is to use the existing open-source project [Theresa-0328/MHY_Scanner](https://github.com/Theresa-0328/MHY_Scanner):
+
+1. Download and run `MHY_Scanner`.
+2. Use its account management UI to log in.
+3. After login succeeds, open its `Config/userinfo.json`.
+4. Copy the corresponding `type`, `uid`, `mid`, and `access_key` fields into this repository's `Config/userinfo.json`.
+
+Do not commit your filled `Config/userinfo.json`; it contains login credentials and is ignored by `.gitignore`.
+
 Or point to an existing MHY Scanner config without copying it:
 
 ```powershell
@@ -57,3 +68,7 @@ python .\stream_scan_once.py
 - Ignore already-used tickets and keep watching for the next QR.
 
 Console messages include `REPLACE` / `NO_REPLACE` when the floating stream compares against stable streams.
+
+## Credits
+
+Thanks to [Theresa-0328/MHY_Scanner](https://github.com/Theresa-0328/MHY_Scanner). This package reuses the same login-state format and packages the WeChat QR model files from that project.
