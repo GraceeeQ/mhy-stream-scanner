@@ -1,0 +1,11 @@
+{
+  "last_account": 1,
+  "account": [
+    {
+      "type": "官服",
+      "uid": "YOUR_UID",
+      "mid": "YOUR_MIHOYO_MID",
+      "access_key": "YOUR_STOKEN_OR_EXISTING_MHY_SCANNER_ACCESS_KEY"
+    }
+  ]
+}

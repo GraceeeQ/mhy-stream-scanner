@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.log
+
+Config/userinfo.json
+.env
+
+stream_debug_*.jpg
+desktop_*.png
+last_bili_stream_url.txt
+
+pydeps/
+pydeps410/
